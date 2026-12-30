@@ -1,0 +1,21 @@
+IR ANTHONY PRO - CONFIG IR ANTHONY PRO
+Nom: IR ANTHONY
+Type: VLESS
+Target: zain.blogblog.com:443
+UUID: 33d55e97-26ab-4e59-9f37-7a944044baaa
+Path: /
+SNI: zain.blogblog.com
+Host: zainfree-qsb12n-750060535777.us-east4.run.app
+Transport: Websocket
+Security: TLS
+Mux: ON
+Mode: Proxy -> Target
+Proxy: 57.144.138.4:8080
+Payload: CONNECT zain.blogblog.com:443 HTTP/1.1[crlf]x-connected-to: weiorq-fba-edge-shv-02-ccu1.facebook.com[crlf]proxy-connection: alwayskeep-alive[crlf]connection: alwayskeep-alive[crlf]user-agent: FBAV/0.0.0[crlf]x-iorg-bsid: @Data[crlf][crlf]
+
+PAGE DECODER IR ANTHONY PRO
+Bouton: DECODER SERVEUR
+Case: Coller lien VLESS / VMess / Trojan
+Resultat: Montre Target, Port, UUID, Path, SNI, Host, Proxy, Payload
+Bouton: DECODER FICHIER
+En bas: Enregistre a IR ANTHONY PRO
