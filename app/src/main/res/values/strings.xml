@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">GHOST VPN</string>
+    <string name="app_name">PRO TUNNEL </string>
     <string name="sc_ping">Ping all</string>
     <string name="developer_name">Développé par IR ANTHONY</string>
-    <string name="developer_contact">IR ANTHONY OFFICIEL</string>
+    <string name="developer_contact">IR ANTHONY PRO</string>
 </resources>
